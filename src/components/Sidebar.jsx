@@ -5,7 +5,7 @@ import { assets } from "../assets/assets";
 const Sidebar = () => {
   return (
     <aside className="sm:w-64 w-full     border-gray-200 shadow-sm flex flex-col justify-between p-4 sm:h-screen  h-[95px] max-sm:overflow-x-scroll ">
-      {/* Header */}
+      
      <div className="flex sm:flex-col" >
          <div className=" pb-4 border-b border-gray-100 max-sm:hidden">
         <h2 className="text-xl font-bold text-gray-900">Dashboard</h2>
@@ -14,7 +14,7 @@ const Sidebar = () => {
         </p>
       </div>
 
-      {/* Navigation */}
+      
       <div className="flex sm:flex-col gap-2 ">
 
         <NavLink
@@ -98,7 +98,7 @@ const Sidebar = () => {
       </div>
      </div>
 
-      {/* Bottom Section */}
+      
       <div className="max-sm:hidden ">
         <div className="rounded-xl bg-gray-50 border border-gray-200 p-4">
           <h3 className="font-semibold text-gray-800">

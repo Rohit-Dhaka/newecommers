@@ -17,12 +17,12 @@ const Navbar = ({ setToken }) => {
         
         
 
-        {/* Right Side */}
+        
         <div className="flex items-center gap-4">
 
          
 
-          {/* Logout Button */}
+          
           <button
             onClick={() => setToken("")}
             className="px-5 py-2.5 bg-black text-white rounded-xl font-medium transition-all duration-300 hover:bg-gray-800 hover:shadow-lg active:scale-95"
