@@ -8,6 +8,7 @@ import Orders from './pages/Orders'
 import Login from './components/Login'
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css'
+import ScrollToTop from './components/ScrollToTop'
 
 export const backendUrl = import.meta.env.VITE_BACKEND_URL;
 console.log("backendUrl",backendUrl)
@@ -24,6 +25,7 @@ const App = () => {
 
   return (
     <div className='bg-gray-50 min-h-screen'>
+      <ScrollToTop/>
       <ToastContainer />
 
       { token === ""
